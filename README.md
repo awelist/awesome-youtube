@@ -40,6 +40,7 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 - [StreamYard](https://streamyard.com/) — Browser-based live streaming tool.
 - [Clips Kitty](https://github.com/ColinGPT9/clips-studio) — Open-source desktop app that turns long videos and streams into captioned YouTube Shorts on your own PC.
 - [YouTube Thumbnail Download](https://youtubethumbnaildownload.com/) — Free web tool and Chrome/Firefox extension that saves video, Shorts and Live thumbnails in every resolution YouTube serves.
+- [TransposeAny](https://www.transposeany.com) — Free Chrome extension for musicians learning songs from YouTube videos: change key, slow down, live chords and loops that land on the beat.
 
 ## YouTube SEO & Analytics
 
