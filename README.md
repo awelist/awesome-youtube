@@ -43,6 +43,7 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 
 ## YouTube SEO & Analytics
 
+- [FollowGlide Watch Time Calculator](https://followglide.com/youtube-watch-time-calculator/) — Estimate watch hours and compare how many views a goal requires at two average view durations.
 - [Social Blade](https://socialblade.com/) — Analytics and statistics for YouTube channels.
 - [Noxinfluencer](https://www.noxinfluencer.com/) — Influencer marketing and analytics platform for YouTube.
 - [Keyword Tool for YouTube](https://keywordtool.io/youtube) — Discover keywords and tags for YouTube videos.
