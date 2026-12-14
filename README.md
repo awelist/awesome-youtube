@@ -54,6 +54,7 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 - [OrkasVideoStudio](https://github.com/Orkas-AI/Orkas-VideoStudio) — Open-source, local-first toolkit for agent-driven video composition, editing, and transcription.
 - [Shotcut](https://shotcut.org/) — Open-source, cross-platform video editor.
 - [CapCut](https://www.capcut.com/) — Free all-in-one video editing app.
+- [Vidmoat](https://www.vidmoat.com/) — Hosted AI video editor for YouTube and Shorts: describe edits in chat, review them on a multi-track timeline, render MP4.
 
 ## YouTube Bots & APIs
 
