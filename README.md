@@ -40,6 +40,7 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 - [StreamYard](https://streamyard.com/) — Browser-based live streaming tool.
 - [Clips Kitty](https://github.com/ColinGPT9/clips-studio) — Open-source desktop app that turns long videos and streams into captioned YouTube Shorts on your own PC.
 - [YouTube Thumbnail Download](https://youtubethumbnaildownload.com/) — Free web tool and Chrome/Firefox extension that saves video, Shorts and Live thumbnails in every resolution YouTube serves.
+- [Kling AI](https://kling.ai/) — AI video and image generation platform with open-source [agent skills](https://github.com/klingai-tech/skills) and remote OAuth 2.1 MCP (`https://kling.ai/mcp/plugin`) for YouTube Shorts, cinematic B-roll, and custom thumbnails.
 
 ## YouTube SEO & Analytics
 
