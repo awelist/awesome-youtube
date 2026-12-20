@@ -40,6 +40,7 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 - [StreamYard](https://streamyard.com/) — Browser-based live streaming tool.
 - [Clips Kitty](https://github.com/ColinGPT9/clips-studio) — Open-source desktop app that turns long videos and streams into captioned YouTube Shorts on your own PC.
 - [YouTube Thumbnail Download](https://youtubethumbnaildownload.com/) — Free web tool and Chrome/Firefox extension that saves video, Shorts and Live thumbnails in every resolution YouTube serves.
+- [aiclip](https://clippingaifree.com/) — Free browser-local tool for clipping long YouTube videos and podcasts into 9:16 Shorts using audio-peak detection, safe-zone previews, and copy-ready desktop FFmpeg commands (zero uploads, no watermark).
 
 ## YouTube SEO & Analytics
 
