@@ -35,6 +35,7 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 ## YouTube Creator Tools
 
 - [TubeBuddy](https://www.tubebuddy.com/) — Browser extension for channel management and optimization.
+-  [TubeMetrix](https://tubemetrix.net/) - Export YouTube comments and live chat to Excel, CSV, JSON, TXT, or AI-ready Markdown.
 - [vidIQ](https://vidiq.com/) — YouTube channel growth and analytics tool.
 - [Canva](https://www.canva.com/youtube/) — Graphics and thumbnails creation for YouTube.
 - [StreamYard](https://streamyard.com/) — Browser-based live streaming tool.
