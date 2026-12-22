@@ -37,6 +37,7 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 - [TubeBuddy](https://www.tubebuddy.com/) — Browser extension for channel management and optimization.
 - [vidIQ](https://vidiq.com/) — YouTube channel growth and analytics tool.
 - [Canva](https://www.canva.com/youtube/) — Graphics and thumbnails creation for YouTube.
+- [SpokesX](https://www.spokesx.com/) — AI spokesperson and short-form video workspace for creating 9:16 YouTube Shorts and 16:9 explainers with reusable virtual actors, upfront credit quotes, and human pre-publish review.
 - [StreamYard](https://streamyard.com/) — Browser-based live streaming tool.
 - [Clips Kitty](https://github.com/ColinGPT9/clips-studio) — Open-source desktop app that turns long videos and streams into captioned YouTube Shorts on your own PC.
 - [YouTube Thumbnail Download](https://youtubethumbnaildownload.com/) — Free web tool and Chrome/Firefox extension that saves video, Shorts and Live thumbnails in every resolution YouTube serves.
