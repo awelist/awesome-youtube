@@ -41,6 +41,7 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 - [Clips Kitty](https://github.com/ColinGPT9/clips-studio) — Open-source desktop app that turns long videos and streams into captioned YouTube Shorts on your own PC.
 - [YouTube Thumbnail Download](https://youtubethumbnaildownload.com/) — Free web tool and Chrome/Firefox extension that saves video, Shorts and Live thumbnails in every resolution YouTube serves.
 - [YapCam](https://yapcam.cc/teleprompter) - Free teleprompter for talking-to-camera videos: it scrolls with your voice in the browser and records webcam takes, and the iPhone app keeps the script under the front camera.
+- [YToolkit](https://ytoolkit.app/) — 137 free browser tools for YouTube creators, including channel analysis, tag generation, thumbnail helpers, and video and audio converters; no account required.
 
 ## YouTube SEO & Analytics
 
