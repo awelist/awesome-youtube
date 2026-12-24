@@ -41,6 +41,7 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 - [Clips Kitty](https://github.com/ColinGPT9/clips-studio) — Open-source desktop app that turns long videos and streams into captioned YouTube Shorts on your own PC.
 - [YouTube Thumbnail Download](https://youtubethumbnaildownload.com/) — Free web tool and Chrome/Firefox extension that saves video, Shorts and Live thumbnails in every resolution YouTube serves.
 - [YapCam](https://yapcam.cc/teleprompter) - Free teleprompter for talking-to-camera videos: it scrolls with your voice in the browser and records webcam takes, and the iPhone app keeps the script under the front camera.
+- [Marly Studio](https://marly.studio/) — Web app that turns long recordings and Twitch, Kick or TikTok VODs into captioned vertical clips for YouTube Shorts, with a free watermarked tier.
 
 ## YouTube SEO & Analytics
 
