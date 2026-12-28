@@ -1,41 +1,76 @@
-doc "Awesome Name" {
+doc "Awesome YouTube" {
   badges [
-    custom("Awesome Lists", "https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg", "https://github.com/awelist/awesome"),
-    custom("Support Open Work", "https://img.shields.io/badge/Support-Open%20Work-0A0A0A?style=flat&logo=github", "https://github.com/awelist/support"),
-    custom("GitHub Sponsor", "https://srv-cdn.himpfen.io/badges/github/github-flat.svg", "https://github.com/sponsors/awelist"),
-    custom("Buy Me a Coffee", "https://srv-cdn.himpfen.io/badges/buymeacoffee/buymeacoffee-flat.svg", "https://buymeacoffee.com/awesomelists"),
-    custom("Ko-Fi", "https://srv-cdn.himpfen.io/badges/kofi/kofi-flat.svg", "https://ko-fi.com/awesomelists"),
-    custom("PayPal", "https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg", "https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ"),
-    custom("X", "https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg", "https://x.com/awelist"),
+    custom("Awesome Lists", "https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg", "https://github.com/brandonhimpfen/awesome-lists"),
+    custom("Support Open Work", "https://img.shields.io/badge/Support-Open%20Work-0A0A0A?style=flat&logo=github", "https://github.com/brandonhimpfen/support"),
+    custom("GitHub Sponsor", "https://srv-cdn.himpfen.io/badges/github/github-flat.svg", "https://github.com/sponsors/brandonhimpfen"),
+    custom("Buy Me a Coffee", "https://srv-cdn.himpfen.io/badges/buymeacoffee/buymeacoffee-flat.svg", "https://buymeacoffee.com/brandonhimpfen"),
+    custom("Ko-Fi", "https://srv-cdn.himpfen.io/badges/kofi/kofi-flat.svg", "https://ko-fi.com/brandonhimpfen"),
+    custom("X", "https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg", "https://x.com/ListsAwesome"),
     custom("Facebook", "https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg", "https://www.facebook.com/awesomelists")
   ]
   toc = auto
 
+  | [![DOI](https://zenodo.org/badge/1021711169.svg)](https://doi.org/10.5281/zenodo.19682102) <br />
+  | [![PayPal](https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg)](https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ) <br />
+  |
   | 📌 This repository is archived with Zenodo and can be cited using the DOI above.
   |
-  | > A curated list of resources for
-  |
-  | Statement about the importance of the topic. Statement about who the list is intended for.
+  | > A curated list of high-quality tools, resources, guides, and communities for YouTube creators, marketers, and enthusiasts.
   |
   | _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.com/sponsors/brandonhimpfen)._
 
-  section "Section" {
-    | About this section. Keep this short and focused on what the resources represent.
-    |
-    | - [Example Project One](https://example.com/project-one) — Short, neutral description of what this resource does.
-    | - [Example Project Two](https://example.com/project-two) — Short, neutral description of what this resource does.
+  section "Official Resources" {
+    | - [YouTube Help Center](https://support.google.com/youtube/) — Official support and help articles.
+    | - [YouTube Creator Academy](https://creatoracademy.youtube.com/) — Free courses for YouTube content creators.
+    | - [YouTube for Press](https://www.youtube.com/intl/en-GB/about/press/) — Official media resources.
   }
 
-  section "Another Section" {
-    section "Subsection" {
-      | - [Example Tool One](https://example.com/tool-one) — Short, neutral description of what this resource does.
-      | - [Example Tool Two](https://example.com/tool-two) — Short, neutral description of what this resource does.
-    }
+  section "YouTube Creator Tools" {
+    | - [TubeBuddy](https://www.tubebuddy.com/) — Browser extension for channel management and optimization.
+    | - [vidIQ](https://vidiq.com/) — YouTube channel growth and analytics tool.
+    | - [Canva](https://www.canva.com/youtube/) — Graphics and thumbnails creation for YouTube.
+    | - [StreamYard](https://streamyard.com/) — Browser-based live streaming tool.
+    | - [Clips Kitty](https://github.com/ColinGPT9/clips-studio) — Open-source desktop app that turns long videos and streams into captioned YouTube Shorts on your own PC.
+    | - [YouTube Thumbnail Download](https://youtubethumbnaildownload.com/) — Free web tool and Chrome/Firefox extension that saves video, Shorts and Live thumbnails in every resolution YouTube serves.
+    | - [YapCam](https://yapcam.cc/teleprompter) - Free teleprompter for talking-to-camera videos: it scrolls with your voice in the browser and records webcam takes, and the iPhone app keeps the script under the front camera.
+  }
+
+  section "YouTube SEO & Analytics" {
+    | - [Social Blade](https://socialblade.com/) — Analytics and statistics for YouTube channels.
+    | - [Noxinfluencer](https://www.noxinfluencer.com/) — Influencer marketing and analytics platform for YouTube.
+    | - [Keyword Tool for YouTube](https://keywordtool.io/youtube) — Discover keywords and tags for YouTube videos.
+    | - [YouTube Shorts Engagement Rate Benchmarks](https://www.nolyn.ai/case-studies/youtube-shorts-engagement-rate-benchmarks) — Compares public likes and comments per view by channel subscriber tier and category.
+  }
+
+  section "Video Editing Software" {
+    | - [DaVinci Resolve](https://www.blackmagicdesign.com/products/davinciresolve/) — Professional-grade video editing and color grading software.
+    | - [OrkasVideoStudio](https://github.com/Orkas-AI/Orkas-VideoStudio) — Open-source, local-first toolkit for agent-driven video composition, editing, and transcription.
+    | - [Shotcut](https://shotcut.org/) — Open-source, cross-platform video editor.
+    | - [CapCut](https://www.capcut.com/) — Free all-in-one video editing app.
+  }
+
+  section "YouTube Bots & APIs" {
+    | - [YouTube Data API](https://developers.google.com/youtube/v3) — Official API for accessing YouTube data.
+    | - [yt-dlp](https://github.com/yt-dlp/yt-dlp) — Command-line YouTube video downloader.
+    | - [pytube](https://github.com/pytube/pytube) — Python library for downloading YouTube content.
+  }
+
+  section "Learning & Courses" {
+    | - [Think Media](https://www.youtube.com/c/ThinkMediaTV) — YouTube channel about growing a YouTube channel and video production tips.
+    | - [Video Influencers](https://www.youtube.com/c/videoinfluencers) — YouTube marketing and growth strategies.
+    | - [Justin Brown – Primal Video](https://www.youtube.com/c/primalvideo) — Tutorials on video editing and YouTube growth.
+  }
+
+  section "Communities & Forums" {
+    | - [YouTube Community](https://support.google.com/youtube/community) — Official community help forum.
+    | - [r/YouTube](https://www.reddit.com/r/YouTube/) — Reddit community for general YouTube discussions.
+    | - [r/NewTubers](https://www.reddit.com/r/NewTubers/) — Community for new YouTube creators.
   }
 
   section "Related Awesome Lists" {
-    | - [Awesome Example One](https://example.com/awesome-one) — Short, neutral description of the related list.
-    | - [Awesome Example Two](https://example.com/awesome-two) — Short, neutral description of the related list.
+    | - **[Awesome Social Media](https://github.com/brandonhimpfen/awesome-social-media)**
+    | - **[Awesome Content Marketing](https://github.com/brandonhimpfen/awesome-content-marketing)**
+    | - **[Awesome Podcasting Tools](https://github.com/brandonhimpfen/awesome-podcasting-tools)**
   }
 
   section "Contribute" {
@@ -45,17 +80,6 @@ doc "Awesome Name" {
   }
 
   section "License" {
-    | [![CC0](https://mirrors.creativecommons.org/presskit/buttons/88x31/svg/cc-zero.svg)](https://creativecommons.org/publicdomain/zero/1.0/)
-  }
-
-  section "Maintenance" {
-    | This template includes GitHub Actions workflows for automated link checking:
-    |
-    | - **Links (PR)** checks Markdown links on pull requests.
-    | - **Links (Scheduled → Issue)** runs weekly and opens or updates an issue if it finds broken links.
-    |
-    | You can tune link checking behavior in `lychee.toml`.
-    |
-    | Automated checks: link checking (PR + weekly), duplicate URL detection, and a lightweight Awesome List lint.
+    | [![CC0](https://mirrors.creativecommons.org/presskit/buttons/88x31/svg/by-sa.svg)](http://creativecommons.org/licenses/by-sa/4.0/)
   }
 }
