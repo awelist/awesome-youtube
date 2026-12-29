@@ -43,6 +43,7 @@ toc = auto
     | - [YouTube Data API](https://developers.google.com/youtube/v3) — Official API for accessing YouTube data.
     | - [yt-dlp](https://github.com/yt-dlp/yt-dlp) — Command-line YouTube video downloader.
     | - [pytube](https://github.com/pytube/pytube) — Python library for downloading YouTube content.
+    | - [YouTube Transcript AI (Plainprobe)](https://apify.com/plainprobe/youtube-transcript-ai) - Hosted YouTube transcript API for videos, playlists, channels, and search results, with timestamped segments, SRT/VTT exports, metadata, chapter-aware RAG chunks, and Apify API and MCP integrations.
   }
 
   section "Learning & Courses" {
